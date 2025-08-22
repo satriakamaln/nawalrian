@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Rian & Nawal's Wedding</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+        integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<body>
+    <audio id="musik-tema" loop>
+        <source src="music/turning-page.m4a" type="audio/mp4" />
+        Browser Anda tidak mendukung elemen audio.
+    </audio>
+
+    <div class="container">
+        <div id="audioPermissionPopup" class="popup-permission">
+            <p>Aktifkan mikrofon di browser kamu ya</p>
+            <button id="izinkanAudioBtn">OK</button>
+        </div>
+
+        <div id="pembuka">
+            <div class="content-pembuka">
+                <img src="images/pesawat-aja.png" alt="Pesawat" class="pesawatPembuka" id="pesawatPembuka"
+                    draggable="false">
+                <img src="images/bg1.png" id="bg-pembuka">
+                <div class="judulUndangan">
+                    <p id="judul1">Keberangkatan &nbsp;Terakhir</p>
+                    <p id="namaTamu">Hai Tamu Undangan</p>
+                    <p class="subJudulUndangan">Kami mengundangmu untuk mengikuti perjalanan cinta kami</p>
+                </div>
+                <div id="petunjuk">
+                    <p>Tiup pesawat untuk memulai perjalanan</p>
+                </div>
+                <img src="images/angin.png" id="anginEffect">
+
+                <p id="mic-error-msg">
+                    Mikrofon tidak tersedia atau akses ditolak. Sentuh tombol untuk membuka undangan.
+                </p>
+                <button id="buka-undangan" style="display: none;">Sentuh untuk membuka</button>
+            </div>
+        </div>
+
+        <div id="subPembuka">
+            <img src="images/bgAwan.png" id="bg-SubPembuka">
+            <p>"Pesawat yang kamu terbangkan menjadi doa restu bagi kami untuk menjemput takdir yang telah lama menanti
+                di ujung cakrawala waktu."</p>
+            <img src="images/pesawat-aja.png" alt="Pesawat" class="pesawatSubPembuka" id="pesawatSubPembuka"
+                draggable="false">
+        </div>
+
+        <div id="kabutPage">
+            <img src="images/bgKabut.png" id="bg-kabut">
+            <p id="judul2">MENYIBAK KERAGUAN</p>
+            <img src="images/jejak-pesawat.png" alt="Jejak-pesawat" class="jejakPesawat" id="jejakPesawat"
+                draggable="false">
+            <img src="images/pesawat-aja.png" alt="Pesawat" class="pesawatAwan" id="pesawatAwan" draggable="false">
+
+            <div class="tanggal" id="tanggal">
+                <h3>Save the date</h3>
+                <h2>30.08.2025</h2>
+            </div>
+
+            <img src="images/kabut.png" alt="Awan" class="awan4" id="awan4" draggable="false">
+            <img src="images/kabut.png" alt="Awan" class="awan3" id="awan3" draggable="false">
+            <img src="images/kabut.png" alt="Awan" class="awan2" id="awan2" draggable="false">
+            <img src="images/kabut.png" alt="Awan" class="awan" id="awan" draggable="false">
+            <img src="images/swipe.png" alt="swipe icon" class="swipeIcon" draggable="false">
+
+            <p class="kabutInfo">Singkirkan awan keraguan ini untuk melihat cahaya kepastian di baliknya</p>
+        </div>
+
+        <div id="subKabut">
+            <img src="images/bgSubKabut.png" id="bg-SubKabut">
+            <p>"Setiap awan kabut yang tersingkap menjadi simbol keikhlasan dan kesabaran dari
+                menaklukan berbagai rintangan. Dibaliknya, tersimpan sebuah hari untuk menyatukan dua insan pada
+                perjalanan ibadah yang abadi."</p>
+
+            <img src="images/pesawat-aja.png" alt="Pesawat" class="pesawatSubKabut" id="pesawatSubKabut"
+                draggable="false">
+        </div>
+
+        <div id="bintangPage">
+            <img src="images/bgBintang.png" id="bg-bintang">
+
+            <canvas id="canvas"></canvas>
+
+            <p class="bintangInfo">Ketuk Bintang-Bintang Di Bawah Ini</p>
+
+            <img src="/images/bintang1.png" id="b1" class="bintang" style="top: 125px; left: 280px;" />
+            <img src="/images/bintang2.png" id="b2" class="bintang" style="top: 225px; left: 150px;" />
+            <img src="/images/bintang2.png" id="b3" class="bintang" style="top: 145px; left: 30px;" />
+            <img src="/images/bintang2.png" id="b4" class="bintang" style="top: 335px; left: 80px;" />
+            <img src="/images/bintang2.png" id="b5" class="bintang" style="top: 485px; left: 150px;" />
+            <img src="images/tap.png" alt="swipe icon" class="tapIcon" draggable="false">
+            <img src="/images/loveline2.png" alt="loveline" id="loveline">
+
+            <p class="bintangInfo2">Semesta telah memilihkan jalannya. Tenunlah bintang-bintang dan saksikan takdir kami
+                terungkap di angkasa.</p>
+
+            <p id="judul3">MENENUN TAKDIR</p>
+            <img src="images/pesawat-aja.png" alt="Pesawat" class="pesawatBintang" id="pesawatBintang"
+                draggable="false">
+        </div>
+
+        <div id="subBintang">
+            <img src="images/bgSubBintang.png" id="bg-SubBintang">
+            <p>"Dua bintang tak lagi bersinar sendiri. Garis takdir telah kau sambungkan antar
+                bintang, menandakan terajutnya sebuah konstelasi baru sebagai penanda bersatunya dua jiwa."
+            </p>
+            <img src="images/pesawat-aja.png" alt="Pesawat" class="pesawatSubBintang" id="pesawatSubBintang"
+                draggable="false">
+        </div>
+
+        <div id="lokasiPage">
+            <img src="images/bgLokasiOri.png" alt="Background Lokasi" class="bg-full" />
+            <img src="images/bgLokasiTitle.png" alt="Background Lokasi" class="textTitle" />
+            <img src="images/bgLokasiText.png" alt="Background Lokasi" class="textLokasi" />
+            <img src="images/pesawat-aja.png" alt="Pesawat" class="pesawatLokasi" id="pesawatLokasi" draggable="false">
+            <button id="kehadiranBtn">Saya ingin hadir</button>
+        </div>
+
+        <div id="konfirmasiPage">
+            <img src="images/bgKonfirmasi.png" alt="Background Konfirmasi" class="bg-full" />
+            <img src="images/pesawat-aja.png" alt="Pesawat" class="pesawatKonfirmasi" id="pesawatKonfirmasi"
+                draggable="false">
+            <div class="formFrame">
+                <h2 class="konfirmasiTitle">Konfirmasi Kehadiran</h2>
+                <form class="formKonfirmasi" id="form-konfirmasi">
+                    <input type="text" name="namamu" placeholder="Namamu" required />
+                    <table>
+                        <td><span>Bersama :</span></td>
+                        <td>
+                            <select name="jumlahRekan" id="jumlahRekan" class="jumlahRekan">
+                                <option value="0">0</option>
+                                <option value="1">1 Orang</option>
+                                <option value="2">2 Orang</option>
+                                <option value="3">3 Orang</option>
+                            </select>
+                        </td>
+                    </table>
+
+                    <div id="inputRekanWrapper"></div>
+
+                    <input type="email" name="email" placeholder="Email" required />
+                    <p class="konfirmasiInfo">Kami akan mengirimkan frame IG story, kartu ucapan,
+                        rundown acara, akses dan barcode ke email kamu.</p>
+
+                    <p class="form_message" id="form_message"></p>
+                    <button type="submit" id="submitBtn">Kirim</button>
+                </form>
+            </div>
+
+            <div class="cardKonfirmasi" id="cardKonfirmasi">
+                <h2>Terima kasih atas konfirmasinya, cek emailmu sekarang ya</h2>
+                <h2>Sampai berjumpa</h2>
+            </div>
+        </div>
+    </div>
+
+    <script src="js/script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js">
+    </script>
+
+</body>
+
+
+</html>
